@@ -1,0 +1,5 @@
+
+        func invalid() string int {
+            return "Hello";
+        };
+        

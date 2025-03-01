@@ -1,0 +1,1 @@
+func,isPositive,(,x,int,),boolean,{,return,x,>,0,;,},;,<EOF>

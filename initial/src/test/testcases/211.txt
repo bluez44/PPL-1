@@ -1,0 +1,8 @@
+
+        var x string = "Hello";
+        var y string = "Hello\n World";
+        var z string = "Hello\t World";
+        var t string = "Hello\\ World";
+        var u string = "Hello\" World";
+        var a string = "Hello\r World";
+        

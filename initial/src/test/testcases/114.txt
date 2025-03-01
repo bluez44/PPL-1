@@ -1,0 +1,4 @@
+
+        type IShape interface {
+            getArea(x, y int) float;
+        };

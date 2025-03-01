@@ -1,0 +1,6 @@
+
+        type Rectangle struct {
+            topLeft Point;
+            bottomRight Point;
+        };
+        

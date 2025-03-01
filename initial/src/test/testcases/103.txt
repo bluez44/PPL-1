@@ -1,1 +1,3 @@
-var abc int ;
+
+        var a string = "Hello";
+        var b = "World";

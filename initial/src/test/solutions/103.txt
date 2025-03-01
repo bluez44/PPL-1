@@ -1,1 +1,1 @@
-var,abc,int,;,<EOF>
+var,a,string,=,"Hello",;,var,b,=,"World",;,<EOF>

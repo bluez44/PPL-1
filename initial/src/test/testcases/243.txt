@@ -1,0 +1,5 @@
+
+        type School struct {
+            students [10]string;
+        };
+        

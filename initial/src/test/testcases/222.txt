@@ -1,0 +1,5 @@
+
+        func printMessage() {
+            fmt.Println("Hello, MiniGo!");
+        };
+        

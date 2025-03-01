@@ -1,0 +1,5 @@
+
+        func getZero() int {
+            return 0;
+        };
+        

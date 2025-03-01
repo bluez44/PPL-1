@@ -1,0 +1,1 @@
+func,getPoint,(,),Point,{,return,Point,{,1,,,2,},;,},;,<EOF>

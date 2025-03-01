@@ -1,0 +1,5 @@
+
+        func invalid() int float {
+            return 42;
+        };
+        

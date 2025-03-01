@@ -1,0 +1,5 @@
+
+        func getRectangle() Rectangle {
+            return Rectangle{width: 10, height: 5};
+        };
+        

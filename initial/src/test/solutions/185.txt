@@ -1,0 +1,1 @@
+func,main,(,),{,print,(,add,(,2,,,multiply,(,3,,,4,),),),;,},;,<EOF>

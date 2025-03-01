@@ -1,0 +1,8 @@
+
+        type Person struct {
+            name string;
+            age int;
+        };
+        
+        var p = [2]Person{Person{name: "John", age: 20}, Person{name: "Alice", age: 25}};
+        

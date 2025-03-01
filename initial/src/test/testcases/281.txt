@@ -1,0 +1,5 @@
+
+        func calculate() int {
+            return (a + b) * c;
+        };
+        

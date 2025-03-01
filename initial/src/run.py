@@ -9,6 +9,8 @@ ANTLR_JAR = os.environ.get('ANTLR_JAR')
 TARGET = '../target/main/minigo/parser' if os.name == 'posix' else os.path.normpath('../target/')
 
 def main(argv):
+    
+    
     global ANTLR_JAR, TARGET
     if len(argv) < 1:
         printUsage()

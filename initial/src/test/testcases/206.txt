@@ -1,0 +1,12 @@
+
+        /* This is a block 
+            /*
+            This is another block
+            */ 
+        */
+        ////This is a line comment
+        var a string = "Hello";
+        func main() {
+            a := "Hello World";
+            b := 1 + 2;
+        };

@@ -1,0 +1,5 @@
+
+        func getName() string int {
+            return "Alice";
+        };
+        

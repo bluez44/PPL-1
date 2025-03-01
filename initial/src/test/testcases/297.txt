@@ -1,0 +1,13 @@
+
+        func main() {
+            if x > 10 {
+                if y < 5 {
+                    result := x - y;
+                } else {
+                    result := x + y;
+                };
+            } else {
+                result := x * y;
+            };
+        };
+        

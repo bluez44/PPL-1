@@ -1,0 +1,5 @@
+
+        func processArray(arr [5]int) {
+            fmt.Println(arr[0]);
+        };
+        

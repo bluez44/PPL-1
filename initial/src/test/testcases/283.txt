@@ -1,0 +1,5 @@
+
+        func getPerson() Person {
+            return Person{name: "Alice", age: 25};
+        };
+        

@@ -1,0 +1,8 @@
+
+        type Person struct {
+            height float;
+            weight float;
+        };
+        
+        var p = [2]Person{Person{height: 1.7, weight: 60.0}, Person{height: 1.6, weight: 50.0}};
+        

@@ -1,0 +1,6 @@
+
+        /* Outer comment
+        /* Nested comment */
+        */
+        func main() {}
+        

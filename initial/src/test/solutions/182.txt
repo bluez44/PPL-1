@@ -1,0 +1,1 @@
+var,hexVal,=,0xABCDEF,;,<EOF>

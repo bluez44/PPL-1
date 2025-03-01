@@ -1,0 +1,1 @@
+func,getZero,(,),int,{,return,0,;,},;,<EOF>

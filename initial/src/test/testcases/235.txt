@@ -1,0 +1,10 @@
+
+        type Rectangle struct {
+            width int;
+            height int;
+        };
+
+        func (r Rectangle) Area() int {
+            return r.width * r.height;
+        };
+        

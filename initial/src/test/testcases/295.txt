@@ -1,0 +1,7 @@
+
+        type Student struct {
+            grades [3]int;
+        };
+
+        var s Student = Student{grades: {90, 85, 88}};
+        

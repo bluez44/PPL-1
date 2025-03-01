@@ -1,0 +1,3 @@
+
+        var a, b Person = Person{name: "A"}, Person{name: "B"};
+        

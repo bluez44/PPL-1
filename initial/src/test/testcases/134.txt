@@ -1,0 +1,9 @@
+
+        type Person struct {
+            name string;
+            age int;
+        }
+        func (p Person) GetName() string {
+            return p.name;
+        };
+        

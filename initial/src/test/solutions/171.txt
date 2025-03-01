@@ -1,0 +1,1 @@
+type,Circle,struct,{,radius,float,;,},;,func,(,c,Circle,),GetArea,(,),float,{,return,3.14,*,c,.,radius,*,c,.,radius,;,},;,<EOF>

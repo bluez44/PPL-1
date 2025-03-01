@@ -1,0 +1,8 @@
+
+        type Person struct {
+            phoneNumber [2]string; 
+            name string;
+        };
+        
+        var p = [2]Person{Person{phoneNumber: [2]string{"0123456789", "0987654321"}, name: "John"}, Person{phoneNumber: [2]string{"0123456789", "0987654321"}, name: "Alice"}};
+        

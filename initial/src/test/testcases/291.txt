@@ -1,0 +1,3 @@
+
+        var p Person = Person{age: 30};
+        

@@ -1,0 +1,5 @@
+
+        func main() {
+            result := true && false || !true;
+        };
+        
