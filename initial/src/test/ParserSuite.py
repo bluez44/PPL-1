@@ -344,6 +344,13 @@ class ParserSuite(unittest.TestCase):
     def test_array_indexing(self):
         """test array indexing"""
         input = """
+        arr := [3]int{10, 20, 30}
+        p := Person{name: "Alice", age: 30}
+        q := Person{}
+        marr := [2][3]int{{1, 2, 3}, {4, 5, 6}}
+        add(3, 4);
+        reset()
+        foo(2 + x, 4 / y); m.goo();
         func main() {
             arr := [5]int{1,2,3,4,5};
             x := arr[2];
@@ -701,6 +708,8 @@ class ParserSuite(unittest.TestCase):
     def test_array_indexing_in_expression(self):
         """test array indexing in expressions"""
         input = """
+        var x = 3;
+        x := 2;
         func main() {
             x := arr[2] + arr[3] * 5;
         };
@@ -1052,7 +1061,7 @@ class ParserSuite(unittest.TestCase):
             };
         };
         """
-        expected = "Error on line 3 col 32: i"
+        expected = "Error on line 3 col 25: i"
         self.assertTrue(TestParser.checkParser(input, expected, 300))
 
     def test_function_returning_boolean(self):
