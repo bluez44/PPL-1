@@ -9,10 +9,11 @@ from lexererr import *
 @lexer::members {
 def emit(self):
     tk = self.type
+    text = self.text
 
     if hasattr(self, 'lastTokenType'): 
         if self.type == self.NEWLINE:
-            if self.lastTokenType in {self.ID, self.INTLIT, self.FLOATLIT, self.STRINGLIT,  self.RBRACE, self.BOOLLIT, self.NIL, self.BREAK, self.CONTINUE, self.RETURN}:
+            if (self.lastTokenType in {self.ID, self.INTLIT, self.FLOATLIT, self.STRINGLIT,  self.RBRACE, self.BOOLLIT, self.NIL, self.BREAK, self.CONTINUE, self.RETURN}) or (self.lastTokenText in {'string', 'int', 'float', 'boolean'}) :
                 self.type = self.SEMI
                 self.text = ';'
             else:            
@@ -26,6 +27,7 @@ def emit(self):
         return self.nextToken()  
 
     self.lastTokenType = self.type  
+    self.lastTokenText = self.text
 
     if tk == self.UNCLOSE_STRING:       
         result = super().emit();

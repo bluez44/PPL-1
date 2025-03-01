@@ -1,0 +1,1 @@
+type,Point,struct,{,x,string,;,y,int,;,},;,y,:=,3,;,x,:=,2.,;,x,<,y,;,if,x,<,y,;,var,i,int,;,var,i,=,3,;,var,i,int,=,3,;,<EOF>

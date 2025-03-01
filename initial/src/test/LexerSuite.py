@@ -130,7 +130,7 @@ class LexerSuite(unittest.TestCase):
             continue;
         };""","""for,i,<,10,{,continue,;,},;,<EOF>""",120))
     
-    def test_continue_statement(self):
+    def test_continue_statement2(self):
         """test continue statement"""
         self.assertTrue(TestLexer.checkLexeme("""
         for i < 10 {
@@ -148,7 +148,9 @@ class LexerSuite(unittest.TestCase):
         
     def test_unclosed_string(self):
         """test unclosed string"""
-        self.assertTrue(TestLexer.checkLexeme(""" "Hello World """, """Unclosed string: "Hello World """, 123))
+        self.assertTrue(TestLexer.checkLexeme(""" "Hello World 
+                                              
+                                              """, """Unclosed string: "Hello World """, 123))
         
     def test_illegal_escape(self):
         """test illegal escape in string"""
@@ -661,3 +663,20 @@ class LexerSuite(unittest.TestCase):
             return [5]{1, 2, 3, 4, 5};
         };
         """, """func,getNumbers,(,),[,5,],int,{,return,[,5,],{,1,,,2,,,3,,,4,,,5,},;,},;,<EOF>""", 99))
+        
+    def test_auto_semi(self):
+        """test function returning an array"""
+        self.assertTrue(TestLexer.checkLexeme("""
+        type Point struct {
+            x string
+            y int
+        }
+        
+        y := 3
+        x := 2.
+        x < y
+        if x < y
+        var i int
+        var i = 3
+        var i int = 3
+        """, """type,Point,struct,{,x,string,;,y,int,;,},;,y,:=,3,;,x,:=,2.,;,x,<,y,;,if,x,<,y,;,var,i,int,;,var,i,=,3,;,var,i,int,=,3,;,<EOF>""", 98))

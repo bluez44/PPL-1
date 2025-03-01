@@ -139,16 +139,6 @@ class MiniGoVisitor(ParseTreeVisitor):
         return self.visitChildren(ctx)
 
 
-    # Visit a parse tree produced by MiniGoParser#objreturn.
-    def visitObjreturn(self, ctx:MiniGoParser.ObjreturnContext):
-        return self.visitChildren(ctx)
-
-
-    # Visit a parse tree produced by MiniGoParser#arrayreturn.
-    def visitArrayreturn(self, ctx:MiniGoParser.ArrayreturnContext):
-        return self.visitChildren(ctx)
-
-
     # Visit a parse tree produced by MiniGoParser#callstmt.
     def visitCallstmt(self, ctx:MiniGoParser.CallstmtContext):
         return self.visitChildren(ctx)
