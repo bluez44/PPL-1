@@ -1,5 +1,10 @@
 
-        type Shape interface {
-            getArea() float;
+        func main() {
+            var i = [2][2]string{{"Hello", "World"}, {"Goodbye", "Vietnam"}};
+            for _, value := range i {
+                for _, v := range value {
+                    putStringLn(v);
+                };
+            };
         };
         

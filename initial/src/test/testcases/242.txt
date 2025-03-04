@@ -1,11 +1,10 @@
 
-        type Address struct {
-            city string;
-            zip int;
-        };
-
-        type Person struct {
-            name string;
-            address Address;
+        func main() {
+            x := -12;
+            if (x < 12) {
+                putIntLn(x);
+            } else {
+                fmt.Println("x is greater than 12");
+            };
         };
         

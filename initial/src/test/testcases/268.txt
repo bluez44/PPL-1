@@ -1,5 +1,14 @@
 
-        type Status struct {
-            active bool;
+        type Person struct {
+            name string;
+            age int;
+        };
+        
+        func foo(z string, p Person) int {
+            i := 0;
+            for i < p.age {
+                putStringLn(z + p.name);
+                i += 1;
+            }
         };
         

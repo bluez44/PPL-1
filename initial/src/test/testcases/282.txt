@@ -1,5 +1,6 @@
 
-        type Student struct {
-            grades [5]int;
+        type Action interface {
+            Run();
+            Walk();
         };
         

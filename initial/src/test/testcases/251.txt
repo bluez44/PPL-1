@@ -1,9 +1,12 @@
 
-        type Circle struct {
-            radius float;
-        };
-
-        func (c Circle) getArea() float {
-            return 3.14 * c.radius * c.radius;
+        func main() {
+            var x int;
+            x := 1;
+            y := 2;
+            if (x < y) {
+                putStringLn("x is less than y");
+            } else {
+                putStringLn("x is greater than y");
+            }
         };
         

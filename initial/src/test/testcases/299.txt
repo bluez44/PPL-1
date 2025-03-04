@@ -1,6 +1,23 @@
 
         func main() {
-            arr := [3]int{1, 2, 3};
-            arr[1] := 5;
+            x := 1;
+            y := 2;
+            
+            for x < y {
+                putIntLn(x);
+                x += 1;
+                
+                if (x == y / 2) {
+                    if (x == 1 {
+                        break;
+                        z := 5;
+                        if (x == z) {
+                            putStringLn("x is 2");
+                        }
+                    } else {
+                        continue;
+                    }
+                }
+            }
         };
         

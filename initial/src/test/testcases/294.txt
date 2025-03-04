@@ -1,5 +1,19 @@
 
-        func getName() string int {
-            return "Alice";
+        func main() {
+            var x int = 10;
+            var y float = 2.0;
+            var z string = "Hello";
+            var t boolean = true;
+            
+            putIntLn(x);
+            putFloatLn(y);
+            putStringLn(z);
+            PutBoolLn(t);
+            
+            if (t) {
+                putStringLn("t is true");
+            } else {
+                putStringLn("t is false");
+            }
         };
         

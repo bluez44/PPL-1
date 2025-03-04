@@ -1,9 +1,14 @@
 
-        func main() {
-            for i := 0; i < 10; i += 1 {
-                if i == 5 {
-                    break;
-                };
-            };
+        type Person struct {
+            name string;
+            age int;
+        };
+        
+        func foo(p, q Person) int {
+            i := 0;
+            for i < p.age {
+                putStringLn(p.name + q.name);
+                i += 1;
+            }
         };
         

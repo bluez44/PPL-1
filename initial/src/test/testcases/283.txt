@@ -1,5 +1,7 @@
 
-        func getPerson() Person {
-            return Person{name: "Alice", age: 25};
+        type Action interface {
+            Run();
+            Walk(distance float);
+            Jump(height float);
         };
         

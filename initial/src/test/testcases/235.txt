@@ -1,10 +1,10 @@
 
-        type Rectangle struct {
-            width int;
-            height int;
-        };
-
-        func (r Rectangle) Area() int {
-            return r.width * r.height;
+        func main() {
+            var i = [2][2]int{{1, 2}, {3, 4}};
+            for _, value := range i {
+                for _, v := range value {
+                    putIntLn(v);
+                };
+            };
         };
         

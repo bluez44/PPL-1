@@ -1,5 +1,22 @@
 
-        func getNumber() int {
-            return a +;
+        type Shape interface {
+            Area() float;
+        };
+        
+        type Circle struct {
+            radius float;
+        };
+        
+        func (c Circle) Area() float {
+            return 3.14 * c.radius * c.radius;
+        };
+        
+        type Rectangle struct {
+            width float;
+            height float;
+        };
+        
+        func (r Rectangle) Area() float {
+            return r.width * r.height;
         };
         

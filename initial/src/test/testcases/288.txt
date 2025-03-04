@@ -1,7 +1,13 @@
 
-        func main() {
-            for i := 0 i < 10; i += 1 {
-                fmt.Println(i);
-            };
+        type Shape interface {
+            Area( float;
+        };
+        
+        type Circle struct {
+            radius float;
+        };
+        
+        func (c Circle) Area() float {
+            return 3.14 * c.radius * c.radius;
         };
         

@@ -1,5 +1,12 @@
 
-        func doNothing() {
-            return;
+        func main() {
+            i := 15;
+            for i >= 0 {
+                putIntLn(i);
+                i -= 2;
+                if (i <= 5) {
+                    break;
+                };
+            };
         };
         

@@ -1,3 +1,15 @@
 
-        var arr = [5]int{1, 2, 3, 4, 5;
+        type Person struct {
+            name string;
+            age int;
+        };
+        
+        func foo(p, q Person) int {
+            i := 0;
+            if (p.age < q.age) {
+                putStringLn(p.name + " is younger than " + q.name);
+            } else {
+                putStringLn(p.name + " is older than " + q.name);
+            }
+        };
         

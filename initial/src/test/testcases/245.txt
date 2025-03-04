@@ -1,5 +1,11 @@
 
         func main() {
-            result := (a && b) || (!c);
+            x := 12;
+            y := 22;
+            if (x <= y) {
+                putStringLn("x is less than y");
+            } else {
+                putStringLn("x is greater than y");
+            }  
         };
         

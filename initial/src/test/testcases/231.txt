@@ -1,12 +1,9 @@
 
         func main() {
-            for i := 0; i < 10; i += 1 {
-                if i == 5 {
-                    break;
-                };
-                if i % 2 == 0 {
-                    continue;
-                };
-            };
+            i := 20;
+            for i <= 9 {
+                putIntLn(i);
+                i /= 2;
+            }
         };
         

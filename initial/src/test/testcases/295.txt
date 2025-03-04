@@ -1,7 +1,15 @@
 
-        type Student struct {
-            grades [3]int;
+        func main() {
+            var x int = 10;
+            var y float = 2.0;
+            var z string = "Hello";
+            var t boolean = true;
+            
+            for i := 0; i < 10; i+=1 {
+                putIntLn(i);
+                if (i = x) {
+                    break;
+                }
+            }
         };
-
-        var s Student = Student{grades: {90, 85, 88}};
         

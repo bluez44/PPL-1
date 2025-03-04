@@ -1,9 +1,9 @@
 
         func main() {
-            for i := 0; i < 10; i += 1 {
-                for j := 0; j < 5; j += 1 {
-                    fmt.Println(i, j);
-                };
-            };
-        };
+            var arr = [5]int{1,2,3,4,5};
+            for index, value := range arr {
+                putIntLn(index);
+                putIntLn(value);
+            }
+        };        
         

@@ -1,3 +1,15 @@
 
-        var x, y, z int = 1, 2, 3;
+        func foo(x int, y float) int {
+            putStringLn("Hello");
+            return x + y;
+        };
+        
+        func bar() {
+            putStringLn("World");
+        };
+        
+        func main() {
+            foo(1, 2.0);
+            bar();
+        };
         

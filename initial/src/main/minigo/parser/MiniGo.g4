@@ -94,16 +94,16 @@ lval :
        ID 
      | expr 
      | ID '.' ID ;
-ifstmt : 'if'  expr block ('else' block)? ;
+ifstmt : 'if'  expr block ('else' 'if' expr block)* ('else' block)? ;
 forstmt : 'for' (
                     (assignstmt ';' expr ';' assignstmt) 
                     | expr 
-                    | ((ID|blank_id) (ID|blank_id) ':=' 'range' ID)
+                    | ((ID|blank_id) ',' (ID|blank_id) ':=' 'range' ID)
                 ) 
             block ;
-breakstmt : 'break' ';' ;
-continuestmt : 'continue' ';' ;
-returnstmt : 'return' expr? ';' ;
+breakstmt : 'break' SEMI? ;
+continuestmt : 'continue' SEMI? ;
+returnstmt : 'return' expr? SEMI? ;
 // objreturn :  ID '{' (ID ':' expr ',')* ID ':' expr '}' ;
 // arrayreturn: ('[' INTLIT ']')+ multidimarray? ;
 callstmt : ID ('.' ID)? '(' arglist? ')' (SEMI|NEWLINE)? ;
@@ -117,9 +117,9 @@ expr : expr ('*'|'/'|'%') expr
      | ID
      | ID '(' arglist? ')'
      | ID? arraytype
-     | ID '.' ID ('(' arglist? ')')?
-     | INTLIT
-     | FLOATLIT
+     | ID arraytype? '.' ID ('(' arglist? ')')?
+     | '-'? INTLIT
+     | '-'? FLOATLIT
      | STRINGLIT
      | KEYWORD
      | BOOLLIT
@@ -156,7 +156,7 @@ fragment ESCAPE_SEQUENCE : '\\' [ntr"\\] ;
 
 STRINGLIT : '"' ( ~["\\\n] | ESCAPE_SEQUENCE )* '"' ;
 
-UNCLOSE_STRING: '"' (~["\\\n] | ESCAPE_SEQUENCE)* {raise UncloseString(self.text)};
+UNCLOSE_STRING: '"' (~["\\\n] | ESCAPE_SEQUENCE)* {raise UncloseString(self.text[:-1])};
 ILLEGAL_ESCAPE : '"' ( ~["\\] | ESCAPE_SEQUENCE )* '\\' . ;
 LBRACE : '{' ;
 RBRACE : '}' ;

@@ -1,5 +1,10 @@
 
-        func getRectangle() Rectangle {
-            return Rectangle{width: 10, height: 5};
+        func main() {
+            var i = [2][2]boolean{{true, false}, {false, true}};
+            for _, value := range i {
+                for _, v := range value {
+                    putBoolLn(v);
+                }
+            }
         };
         

@@ -1,13 +1,13 @@
 
+        func foo(x int, y float) int {
+            return x + y;
+        };
         func main() {
-            if x > 10 {
-                if y < 5 {
-                    result := x - y;
-                } else {
-                    result := x + y;
-                };
-            } else {
-                result := x * y;
-            };
+            x := 1;
+            y := 2.5;
+            
+            if (x + y == foo(x, y)) {
+                putStringLn("x + y is equal to foo(x, y)");
+            }
         };
         

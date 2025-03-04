@@ -1,6 +1,15 @@
 
-        type Car struct {
-            model string,
-            year int;
+        func main() {
+            x := 1;
+            y := 2;
+            
+            for x < y {
+                putIntLn(x);
+                x += 1;
+                
+                if (x == y / 2) {
+                    continue;
+                }
+            }
         };
         

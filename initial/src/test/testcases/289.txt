@@ -1,5 +1,19 @@
 
-        func processArray(arr [5]int) {
-            fmt.Println(arr[0]);
+        type Shape interface {
+            Area() float;
+        };
+        
+        type Circle struct {
+            radius float;
+        };
+        
+        func (c Circle) Area() float {
+            return 3.14 * c.radius * c.radius;
+        };
+        
+        func main() {
+            var c Circle;
+            c.radius := 10.0;
+            putFloatLn(c.Area());
         };
         

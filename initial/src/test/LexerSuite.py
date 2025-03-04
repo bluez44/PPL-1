@@ -150,7 +150,7 @@ class LexerSuite(unittest.TestCase):
         """test unclosed string"""
         self.assertTrue(TestLexer.checkLexeme(""" "Hello World 
                                               
-                                              """, """Unclosed string: "Hello World """, 123))
+                                            "  """, """Unclosed string: "Hello World """, 123))
         
     def test_illegal_escape(self):
         """test illegal escape in string"""
@@ -159,7 +159,7 @@ class LexerSuite(unittest.TestCase):
     def test_array_initialization(self):
         """test array initialization"""
         self.assertTrue(TestLexer.checkLexeme("""
-        var arr [3]int = {1,2,3};
+        var arr [3]int = {1,2,3}
         """, """var,arr,[,3,],int,=,{,1,,,2,,,3,},;,<EOF>""", 125))
         
     def test_2D_array(self):
@@ -304,8 +304,7 @@ class LexerSuite(unittest.TestCase):
         self.assertTrue(TestLexer.checkLexeme("""
         "This is a 
         multiline string"
-        """, """Unclosed string: "This is a 
-""", 147))
+        """, """Unclosed string: "This is a """, 147))
 
     def test_function_returning_struct(self):
         """test function returning struct"""
@@ -680,3 +679,63 @@ class LexerSuite(unittest.TestCase):
         var i = 3
         var i int = 3
         """, """type,Point,struct,{,x,string,;,y,int,;,},;,y,:=,3,;,x,:=,2.,;,x,<,y,;,if,x,<,y,;,var,i,int,;,var,i,=,3,;,var,i,int,=,3,;,<EOF>""", 98))
+
+    def test_floatlit_valid_cases(self):
+        """Test valid FLOATLIT cases"""
+        self.assertTrue(TestLexer.checkLexeme("""
+        0.123 123.456 999. 0.0 1.0e3 3.14E-2 2.71e+5 10.5E0
+        """, "0.123,123.456,999.,0.0,1.0e3,3.14E-2,2.71e+5,10.5E0,;,<EOF>", 97))
+
+    def test_floatlit_valid_large_exponent(self):
+        """Test valid FLOATLIT with large exponent"""
+        self.assertTrue(TestLexer.checkLexeme("""
+        6.02E23
+        """, "6.02E23,;,<EOF>", 96))
+    
+    def test_floatlit_valid_negative_exponent(self):
+        """Test valid FLOATLIT with negative exponent"""
+        self.assertTrue(TestLexer.checkLexeme("""
+        9.81e-3
+        """, "9.81e-3,;,<EOF>", 95))
+    
+    def test_floatlit_missing_fraction(self):
+        """Test FLOATLIT with missing fraction part after dot"""
+        self.assertTrue(TestLexer.checkLexeme("""
+        123.
+        """, "123.,;,<EOF>", 94))
+
+    def test_floatlit_missing_integer(self):
+        """Test FLOATLIT with missing integer part before dot"""
+        self.assertTrue(TestLexer.checkLexeme("""
+        .456
+        """, ".,456,;,<EOF>", 93))
+    
+    def test_floatlit_invalid_dot_only(self):
+        """Test invalid FLOATLIT containing only a dot"""
+        self.assertTrue(TestLexer.checkLexeme("""
+        .
+        """, ".,<EOF>", 92))
+    
+    def test_floatlit_invalid_exponent_missing_digits(self):
+        """Test FLOATLIT with exponent but missing exponent digits"""
+        self.assertTrue(TestLexer.checkLexeme("""
+        1.23e
+        """, "1.23,e,;,<EOF>", 91))
+    
+    def test_floatlit_invalid_exponent_missing_sign_digits(self):
+        """Test FLOATLIT with exponent and sign but missing digits"""
+        self.assertTrue(TestLexer.checkLexeme("""
+        4.56E+
+        """, "4.56,E,+,<EOF>", 90))
+    
+    def test_floatlit_invalid_double_dot(self):
+        """Test FLOATLIT with two dots (invalid case)"""
+        self.assertTrue(TestLexer.checkLexeme("""
+        12..34
+        """, "12.,.,34,;,<EOF>", 89))
+    
+    def test_floatlit_invalid_extra_characters(self):
+        """Test FLOATLIT with extra invalid characters"""
+        self.assertTrue(TestLexer.checkLexeme("""
+        1.23abc
+        """, "1.23,abc,;,<EOF>", 88))

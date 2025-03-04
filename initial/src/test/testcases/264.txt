@@ -1,5 +1,10 @@
 
-        func main() {
-            continue;
+        func foo(x int y float) int {
+            putStringLn("Hello");
+            return x + y;
+        };
+        
+        func bar() {
+            putStringLn("World");
         };
         

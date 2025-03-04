@@ -1,5 +1,24 @@
 
-        type Student struct {
-            grades [5]int;
+        type Person struct {
+            name string;
+            age int;
+        };
+        
+        func (p Person) Run(x int, y float) int {
+            putStringLn(p.name + " is running");
+            return x + y;
+        };
+        
+        func foo() int {
+            fmt.Println("Hello");
+            return 1;
+        };
+        
+        func main() {
+            arr := [1][2]Person{ { Person{name: "John", age: 30}, Person{name: "Alice", age: 25} } };
+            
+            fmt.Println(arr[0][0].Run(arr[0][1].Run(1, 2), x * (y / 4)) + arr[0][1].Run(arr[0][1].Run(1, 2), x * (y / 4)));
+
+            foo();
         };
         

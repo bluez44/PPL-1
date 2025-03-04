@@ -1,5 +1,10 @@
 
-        func getValue() int {
-            return 42;
+        func main() int {
+            var arr = [5]int{1,2,3,4,5};
+            for index, value := range arr {
+                putIntLn(index);
+                putIntLn(value);
+            };
+            return 0;
         };
         

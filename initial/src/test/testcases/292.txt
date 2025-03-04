@@ -1,5 +1,18 @@
 
         func main() {
-            result := true && false || !true;
+            arr := [5]string{"Hello", "World", "Vietnam", "Hanoi"};
+            for _, value := range arr {
+                putStringLn(value);
+                
+                if (value == "Vietnam") {
+                    putStringLn("Vietnam is a beautiful country");
+                } else if (value == "Hanoi") {
+                    putStringLn("Hanoi is the capital of Vietnam");
+                } else if (value == "Hanoi") {
+                    putStringLn("Hanoi is the capital of Vietnam");
+                } else {
+                    continue;
+                };
+            };
         };
         

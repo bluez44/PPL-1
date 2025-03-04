@@ -1,5 +1,6 @@
 
-        type Matrix struct {
-            values [3][3]int;
-        };
+        const x = 1;
+        const y = 2;
+        const z = x * y;
+        const t = x - y;
         

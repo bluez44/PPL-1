@@ -1,9 +1,8 @@
 
+        var p int;
         func main() {
-            if x > 10 {
-                if y < 5 {
-                    z := x - y;
-                };
-            };
+            if (p == 0) {
+                fmt.Println("p is 0");
+            }
         };
         

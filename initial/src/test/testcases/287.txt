@@ -1,3 +1,11 @@
 
-        var a, b Person = Person{name: "A"}, Person{name: "B"};
+        type Shape interface {
+            Area() float;
+        };
+        
+        type Action interface {
+            Run();
+            Walk(distance float);
+            Jump(height float);
+        };
         

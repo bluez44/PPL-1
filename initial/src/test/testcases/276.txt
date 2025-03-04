@@ -1,5 +1,4 @@
 
-        func invalid() int float {
-            return 42;
-        };
+        const x = 1;
+        const y = true;
         

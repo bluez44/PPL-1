@@ -1,3 +1,15 @@
 
-        type Empty struct {};
+        func main() {
+            x := 10;
+            y := 20;
+            if (x == 10) {
+                if (y == 20) {
+                    putStringLn("x is 10 and y is 20");
+                } else {
+                    putStringLn("x is 10 and y is not 20");
+                }
+            } else {
+                putStringLn("x is not 1");
+            }
+        };
         

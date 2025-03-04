@@ -1,5 +1,13 @@
 
-        func processPerson(p Person) {
-            fmt.Println(p.name);
+        func main() {
+            var x int = 10;
+            var y float = 2.0;
+            var z string = "Hello";
+            var t boolean = true;
+            
+            putIntLn(x);
+            putFloatLn(y);
+            putStringLn(z);
+            PutBoolLn(t);
         };
         

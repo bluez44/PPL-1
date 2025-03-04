@@ -1,3 +1,5 @@
 
-        var numbers = [3]int{getValue(), getValue(), getValue()};
+        func foo(x int, y float) {
+            putStringLn("Hello");
+        };
         

@@ -1,5 +1,13 @@
 
-        func getValues() [5]int {
-            return [5]{1, 2, 3, 4, 5};
+        func main() {
+            x := 5;
+            y := 5;
+            if (x < y) {
+                putStringLn("x is less than y");
+            } else if (x == y) {
+                putStringLn("x is equal to y");
+            } else {
+                putStringLn("x is greater than y");
+            }
         };
         

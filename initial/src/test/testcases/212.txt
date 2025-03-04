@@ -4,5 +4,5 @@
             age int;
         };
         
-        var p Person = Person{name: "John", age: 20};
+        var p = Person{name: "Ana", age: 32};
         

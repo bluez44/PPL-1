@@ -1,2 +1,5 @@
 func foo () {
+            putIntLn(4);
+            putIntLn(5);
+            putIntLn(6);
         };

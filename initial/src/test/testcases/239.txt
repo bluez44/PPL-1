@@ -1,5 +1,14 @@
 
         func main() {
-            result := (a + b) * (c - d) / e;
+            var i = [2][2]boolean{{true, false}, {false, true}};
+            for _, value := range i {
+                for _, v := range value {
+                    if (v) {
+                        fmt.Println("true");
+                    } else {
+                        fmt.Println("false");
+                    };
+                };
+            };
         };
         

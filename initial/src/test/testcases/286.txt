@@ -1,5 +1,33 @@
 
-        func noReturn {
-            return 5;
+        type Person struct {
+            name string;
+            age int;
+        };
+        
+        type Action interface {
+            Run();
+            Walk(distance float);
+            Jump(height float);
+        };
+        
+        func (p Person) Run() {
+            putStringLn(p.name + " is running");
+        };
+        
+        func (p Person) Walk(distance float) {
+            putStringLn(p.name + " is walking " + distance + " meters");
+        };
+        
+        func (p Person) Jump(height float) {
+            putStringLn(p.name + " is jumping " + height + " meters");
+        };
+        
+        func main() {
+            var p Person;
+            p.name := "John";
+            p.age := 20;
+            p.Run();
+            p.Walk(10.0);
+            p.Jump(2.0);
         };
         

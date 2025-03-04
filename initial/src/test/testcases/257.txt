@@ -1,9 +1,30 @@
 
+        type Person struct {
+            name string;
+            age int;
+        };
+        
+        type Action interface {
+            Run(x int, y float) int;
+        };
+        
+        func (p Person) Run(x int, y float) int {
+            putStringLn(p.name + " is running");
+            return x + y;
+        };
+        
+        func foo() int {
+            return 1;
+        };
+        
         func main() {
-            for i := 0; i < 10; i += 1 {
-                if i == 5 {
-                    break;
-                };
-            };
+            var x int = 10;
+            var t float = 1.04e-2;
+            
+            var arr = [1][5]int{1,2,3,4,5};
+            
+            p := Person{name: "John", age: 20};
+            
+            fmt.Println((p.Run(1, x * (y / 4)) + foo()) + arr[0] * y + (x - y) / 2);
         };
         

@@ -1,5 +1,19 @@
 
-        func getCoordinates() (int, int) {
-            return 10, 20;
+        type Person struct {
+            name string;
+            age int;
         };
+        type Action interface {
+            Run();
+        };
+        func (p Person) Run() {
+            putStringLn(p.name + " is running");
+        };
+        func main() {
+            var p Person;
+            p.name := "John";
+            p.age := 20;
+            p.Run();
+            q := Person{name: "Alice", age: 25};
+        };        
         

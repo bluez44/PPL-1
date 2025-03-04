@@ -1,5 +1,7 @@
 
-        func add(x int, y int) int {
-            return x + y;
+        type Person struct {
+            name string;
+            age int;
         };
+        var x = [2][2]Person{{Person{name: "John", age: 0b1111}, Person{name: "Alice", age: 0xF9}}, {Person{name: "Bob", age: 30}, Person{name: "Charlie", age: 0o44}}};
         

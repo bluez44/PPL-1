@@ -1,5 +1,6 @@
 
-        func main() {
-            break;
+        func foo(x int, y float) int {
+            putStringLn("Hello");
+            return x + y;
         };
         

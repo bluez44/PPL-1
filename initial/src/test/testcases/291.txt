@@ -1,3 +1,5 @@
 
-        var p Person = Person{age: 30};
+        func main() {
+            putStringLn("Hello World");
+        };
         

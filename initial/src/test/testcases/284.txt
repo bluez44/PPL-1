@@ -1,5 +1,14 @@
 
-        func getNumber() int {
-            return;
+        type Person struct {
+            name string;
+            age int;
+        };
+        
+        type Action interface {
+            Run();
+        };
+        
+        func (p Person) Run() {
+            putStringLn(p.name + " is running");
         };
         

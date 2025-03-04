@@ -4,9 +4,9 @@
             This is another block
             */ 
         */
-        ////This is a line comment
-        var a string = "Hello";
+        
+        var a string = "Hello" ////This is a line comment
         func main() {
-            a := "Hello World";
+            a := "Hello" + "World";
             b := 1 + 2;
         };

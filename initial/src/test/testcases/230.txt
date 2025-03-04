@@ -1,7 +1,7 @@
 
         func main() {
-            for x > 0 {
-                x -= 1;
-            };
+            for i := 1; i <= 6; i*=2 {
+                putIntLn(i);
+            }
         };
         

@@ -1,5 +1,19 @@
 
-        type Shape interface {
-            getArea() float;
-        };
+        func main() {
+            var arr = [5]int{1,2,3,4,5};
+            for index, value := range arr {
+                putIntLn(index);
+                putIntLn(value);
+            }
+            var x int;
+            x := 1;
+            y := 2;
+            if (x < y) {
+                putStringLn("x is less than y");
+            } else if (x == y) {
+                putStringLn("x is equal to y");
+            } else {
+                putStringLn("x is greater than y");
+            }
+        };     
         

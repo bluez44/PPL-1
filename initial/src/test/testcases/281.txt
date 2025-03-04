@@ -1,5 +1,5 @@
 
-        func calculate() int {
-            return (a + b) * c;
+        type Action interface {
+            Run();
         };
         

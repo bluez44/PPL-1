@@ -12,7 +12,7 @@ else:
 def serializedATN():
     with StringIO() as buf:
         buf.write("\3\u608b\ua72a\u8133\ub9ed\u417c\u3be7\u7786\u5964\3B")
-        buf.write("\u01b7\4\2\t\2\4\3\t\3\4\4\t\4\4\5\t\5\4\6\t\6\4\7\t\7")
+        buf.write("\u01ce\4\2\t\2\4\3\t\3\4\4\t\4\4\5\t\5\4\6\t\6\4\7\t\7")
         buf.write("\4\b\t\b\4\t\t\t\4\n\t\n\4\13\t\13\4\f\t\f\4\r\t\r\4\16")
         buf.write("\t\16\4\17\t\17\4\20\t\20\4\21\t\21\4\22\t\22\4\23\t\23")
         buf.write("\4\24\t\24\4\25\t\25\4\26\t\26\4\27\t\27\4\30\t\30\4\31")
@@ -43,30 +43,33 @@ def serializedATN():
         buf.write("\22\u0123\13\22\3\22\3\22\5\22\u0127\n\22\3\23\3\23\3")
         buf.write("\24\3\24\3\24\3\24\3\24\3\24\3\24\3\24\5\24\u0133\n\24")
         buf.write("\3\25\3\25\3\25\3\25\5\25\u0139\n\25\3\26\3\26\3\26\3")
-        buf.write("\26\3\26\5\26\u0140\n\26\3\27\3\27\3\27\3\27\3\27\5\27")
-        buf.write("\u0147\n\27\3\30\3\30\3\30\3\30\3\30\3\30\3\30\3\30\3")
-        buf.write("\30\3\30\5\30\u0153\n\30\3\30\3\30\5\30\u0157\n\30\3\30")
-        buf.write("\3\30\3\30\5\30\u015c\n\30\3\30\3\30\3\31\3\31\3\31\3")
-        buf.write("\32\3\32\3\32\3\33\3\33\5\33\u0168\n\33\3\33\3\33\3\34")
-        buf.write("\3\34\3\34\5\34\u016f\n\34\3\34\3\34\5\34\u0173\n\34\3")
-        buf.write("\34\3\34\5\34\u0177\n\34\3\35\3\35\3\35\3\35\3\35\3\35")
-        buf.write("\3\35\3\35\3\35\3\35\3\35\5\35\u0184\n\35\3\35\3\35\5")
-        buf.write("\35\u0188\n\35\3\35\3\35\3\35\3\35\3\35\3\35\5\35\u0190")
-        buf.write("\n\35\3\35\5\35\u0193\n\35\3\35\3\35\3\35\3\35\3\35\3")
-        buf.write("\35\3\35\5\35\u019c\n\35\3\35\3\35\3\35\3\35\3\35\3\35")
-        buf.write("\3\35\3\35\3\35\3\35\3\35\3\35\7\35\u01aa\n\35\f\35\16")
-        buf.write("\35\u01ad\13\35\3\36\3\36\3\36\7\36\u01b2\n\36\f\36\16")
-        buf.write("\36\u01b5\13\36\3\36\2\38\37\2\4\6\b\n\f\16\20\22\24\26")
+        buf.write("\26\3\26\5\26\u0140\n\26\3\27\3\27\3\27\3\27\3\27\3\27")
+        buf.write("\3\27\3\27\7\27\u014a\n\27\f\27\16\27\u014d\13\27\3\27")
+        buf.write("\3\27\5\27\u0151\n\27\3\30\3\30\3\30\3\30\3\30\3\30\3")
+        buf.write("\30\3\30\3\30\3\30\5\30\u015d\n\30\3\30\3\30\3\30\5\30")
+        buf.write("\u0162\n\30\3\30\3\30\3\30\5\30\u0167\n\30\3\30\3\30\3")
+        buf.write("\31\3\31\5\31\u016d\n\31\3\32\3\32\5\32\u0171\n\32\3\33")
+        buf.write("\3\33\5\33\u0175\n\33\3\33\5\33\u0178\n\33\3\34\3\34\3")
+        buf.write("\34\5\34\u017d\n\34\3\34\3\34\5\34\u0181\n\34\3\34\3\34")
+        buf.write("\5\34\u0185\n\34\3\35\3\35\3\35\3\35\3\35\3\35\3\35\3")
+        buf.write("\35\3\35\3\35\3\35\5\35\u0192\n\35\3\35\3\35\5\35\u0196")
+        buf.write("\n\35\3\35\3\35\3\35\5\35\u019b\n\35\3\35\3\35\3\35\3")
+        buf.write("\35\5\35\u01a1\n\35\3\35\5\35\u01a4\n\35\3\35\5\35\u01a7")
+        buf.write("\n\35\3\35\3\35\5\35\u01ab\n\35\3\35\3\35\3\35\3\35\3")
+        buf.write("\35\3\35\5\35\u01b3\n\35\3\35\3\35\3\35\3\35\3\35\3\35")
+        buf.write("\3\35\3\35\3\35\3\35\3\35\3\35\7\35\u01c1\n\35\f\35\16")
+        buf.write("\35\u01c4\13\35\3\36\3\36\3\36\7\36\u01c9\n\36\f\36\16")
+        buf.write("\36\u01cc\13\36\3\36\2\38\37\2\4\6\b\n\f\16\20\22\24\26")
         buf.write("\30\32\34\36 \"$&(*,.\60\62\64\668:\2\t\4\2==AA\4\2\64")
-        buf.write("\64\66\66\3\2\24\31\3\2\37!\3\2\"#\3\2$)\3\2*+\2\u01ee")
+        buf.write("\64\66\66\3\2\24\31\3\2\37!\3\2\"#\3\2$)\3\2*+\2\u020c")
         buf.write("\2=\3\2\2\2\4G\3\2\2\2\6I\3\2\2\2\bt\3\2\2\2\nz\3\2\2")
         buf.write("\2\f\u0080\3\2\2\2\16\u008b\3\2\2\2\20\u0096\3\2\2\2\22")
         buf.write("\u00a6\3\2\2\2\24\u00b4\3\2\2\2\26\u00c8\3\2\2\2\30\u00da")
         buf.write("\3\2\2\2\32\u00e2\3\2\2\2\34\u00f2\3\2\2\2\36\u00f7\3")
         buf.write("\2\2\2 \u0101\3\2\2\2\"\u011d\3\2\2\2$\u0128\3\2\2\2&")
         buf.write("\u0132\3\2\2\2(\u0134\3\2\2\2*\u013f\3\2\2\2,\u0141\3")
-        buf.write("\2\2\2.\u0148\3\2\2\2\60\u015f\3\2\2\2\62\u0162\3\2\2")
-        buf.write("\2\64\u0165\3\2\2\2\66\u016b\3\2\2\28\u019b\3\2\2\2:\u01ae")
+        buf.write("\2\2\2.\u0152\3\2\2\2\60\u016a\3\2\2\2\62\u016e\3\2\2")
+        buf.write("\2\64\u0172\3\2\2\2\66\u0179\3\2\2\28\u01b2\3\2\2\2:\u01c5")
         buf.write("\3\2\2\2<>\5&\24\2=<\3\2\2\2>?\3\2\2\2?=\3\2\2\2?@\3\2")
         buf.write("\2\2@A\3\2\2\2AB\7\2\2\3B\3\3\2\2\2CH\5\6\4\2DH\5\b\5")
         buf.write("\2EH\5\n\6\2FH\5\26\f\2GC\3\2\2\2GD\3\2\2\2GE\3\2\2\2")
@@ -169,65 +172,77 @@ def serializedATN():
         buf.write("\2\u013b\u0140\58\35\2\u013c\u013d\7\64\2\2\u013d\u013e")
         buf.write("\7\32\2\2\u013e\u0140\7\64\2\2\u013f\u013a\3\2\2\2\u013f")
         buf.write("\u013b\3\2\2\2\u013f\u013c\3\2\2\2\u0140+\3\2\2\2\u0141")
-        buf.write("\u0142\7\33\2\2\u0142\u0143\58\35\2\u0143\u0146\5\"\22")
-        buf.write("\2\u0144\u0145\7\34\2\2\u0145\u0147\5\"\22\2\u0146\u0144")
-        buf.write("\3\2\2\2\u0146\u0147\3\2\2\2\u0147-\3\2\2\2\u0148\u015b")
-        buf.write("\7\35\2\2\u0149\u014a\5(\25\2\u014a\u014b\7=\2\2\u014b")
-        buf.write("\u014c\58\35\2\u014c\u014d\7=\2\2\u014d\u014e\5(\25\2")
-        buf.write("\u014e\u015c\3\2\2\2\u014f\u015c\58\35\2\u0150\u0153\7")
-        buf.write("\64\2\2\u0151\u0153\5$\23\2\u0152\u0150\3\2\2\2\u0152")
-        buf.write("\u0151\3\2\2\2\u0153\u0156\3\2\2\2\u0154\u0157\7\64\2")
-        buf.write("\2\u0155\u0157\5$\23\2\u0156\u0154\3\2\2\2\u0156\u0155")
-        buf.write("\3\2\2\2\u0157\u0158\3\2\2\2\u0158\u0159\7\24\2\2\u0159")
-        buf.write("\u015a\7\36\2\2\u015a\u015c\7\64\2\2\u015b\u0149\3\2\2")
-        buf.write("\2\u015b\u014f\3\2\2\2\u015b\u0152\3\2\2\2\u015c\u015d")
-        buf.write("\3\2\2\2\u015d\u015e\5\"\22\2\u015e/\3\2\2\2\u015f\u0160")
-        buf.write("\7.\2\2\u0160\u0161\7=\2\2\u0161\61\3\2\2\2\u0162\u0163")
-        buf.write("\7/\2\2\u0163\u0164\7=\2\2\u0164\63\3\2\2\2\u0165\u0167")
-        buf.write("\7-\2\2\u0166\u0168\58\35\2\u0167\u0166\3\2\2\2\u0167")
-        buf.write("\u0168\3\2\2\2\u0168\u0169\3\2\2\2\u0169\u016a\7=\2\2")
-        buf.write("\u016a\65\3\2\2\2\u016b\u016e\7\64\2\2\u016c\u016d\7\32")
-        buf.write("\2\2\u016d\u016f\7\64\2\2\u016e\u016c\3\2\2\2\u016e\u016f")
-        buf.write("\3\2\2\2\u016f\u0170\3\2\2\2\u0170\u0172\7\13\2\2\u0171")
-        buf.write("\u0173\5:\36\2\u0172\u0171\3\2\2\2\u0172\u0173\3\2\2\2")
-        buf.write("\u0173\u0174\3\2\2\2\u0174\u0176\7\f\2\2\u0175\u0177\t")
-        buf.write("\2\2\2\u0176\u0175\3\2\2\2\u0176\u0177\3\2\2\2\u0177\67")
-        buf.write("\3\2\2\2\u0178\u0179\b\35\1\2\u0179\u017a\7,\2\2\u017a")
-        buf.write("\u019c\58\35\17\u017b\u017c\7\13\2\2\u017c\u017d\58\35")
-        buf.write("\2\u017d\u017e\7\f\2\2\u017e\u019c\3\2\2\2\u017f\u019c")
-        buf.write("\7\64\2\2\u0180\u0181\7\64\2\2\u0181\u0183\7\13\2\2\u0182")
-        buf.write("\u0184\5:\36\2\u0183\u0182\3\2\2\2\u0183\u0184\3\2\2\2")
-        buf.write("\u0184\u0185\3\2\2\2\u0185\u019c\7\f\2\2\u0186\u0188\7")
-        buf.write("\64\2\2\u0187\u0186\3\2\2\2\u0187\u0188\3\2\2\2\u0188")
-        buf.write("\u0189\3\2\2\2\u0189\u019c\5\36\20\2\u018a\u018b\7\64")
-        buf.write("\2\2\u018b\u018c\7\32\2\2\u018c\u0192\7\64\2\2\u018d\u018f")
-        buf.write("\7\13\2\2\u018e\u0190\5:\36\2\u018f\u018e\3\2\2\2\u018f")
-        buf.write("\u0190\3\2\2\2\u0190\u0191\3\2\2\2\u0191\u0193\7\f\2\2")
-        buf.write("\u0192\u018d\3\2\2\2\u0192\u0193\3\2\2\2\u0193\u019c\3")
-        buf.write("\2\2\2\u0194\u019c\7\66\2\2\u0195\u019c\7\67\2\2\u0196")
-        buf.write("\u019c\78\2\2\u0197\u019c\7\63\2\2\u0198\u019c\7\62\2")
-        buf.write("\2\u0199\u019c\7\60\2\2\u019a\u019c\5\20\t\2\u019b\u0178")
-        buf.write("\3\2\2\2\u019b\u017b\3\2\2\2\u019b\u017f\3\2\2\2\u019b")
-        buf.write("\u0180\3\2\2\2\u019b\u0187\3\2\2\2\u019b\u018a\3\2\2\2")
-        buf.write("\u019b\u0194\3\2\2\2\u019b\u0195\3\2\2\2\u019b\u0196\3")
-        buf.write("\2\2\2\u019b\u0197\3\2\2\2\u019b\u0198\3\2\2\2\u019b\u0199")
-        buf.write("\3\2\2\2\u019b\u019a\3\2\2\2\u019c\u01ab\3\2\2\2\u019d")
-        buf.write("\u019e\f\23\2\2\u019e\u019f\t\5\2\2\u019f\u01aa\58\35")
-        buf.write("\24\u01a0\u01a1\f\22\2\2\u01a1\u01a2\t\6\2\2\u01a2\u01aa")
-        buf.write("\58\35\23\u01a3\u01a4\f\21\2\2\u01a4\u01a5\t\7\2\2\u01a5")
-        buf.write("\u01aa\58\35\22\u01a6\u01a7\f\20\2\2\u01a7\u01a8\t\b\2")
-        buf.write("\2\u01a8\u01aa\58\35\21\u01a9\u019d\3\2\2\2\u01a9\u01a0")
-        buf.write("\3\2\2\2\u01a9\u01a3\3\2\2\2\u01a9\u01a6\3\2\2\2\u01aa")
-        buf.write("\u01ad\3\2\2\2\u01ab\u01a9\3\2\2\2\u01ab\u01ac\3\2\2\2")
-        buf.write("\u01ac9\3\2\2\2\u01ad\u01ab\3\2\2\2\u01ae\u01b3\58\35")
-        buf.write("\2\u01af\u01b0\7\4\2\2\u01b0\u01b2\58\35\2\u01b1\u01af")
-        buf.write("\3\2\2\2\u01b2\u01b5\3\2\2\2\u01b3\u01b1\3\2\2\2\u01b3")
-        buf.write("\u01b4\3\2\2\2\u01b4;\3\2\2\2\u01b5\u01b3\3\2\2\2\66?")
-        buf.write("GNY]eip~\u0089\u0091\u009d\u00a2\u00ae\u00b9\u00bd\u00c2")
+        buf.write("\u0142\7\33\2\2\u0142\u0143\58\35\2\u0143\u014b\5\"\22")
+        buf.write("\2\u0144\u0145\7\34\2\2\u0145\u0146\7\33\2\2\u0146\u0147")
+        buf.write("\58\35\2\u0147\u0148\5\"\22\2\u0148\u014a\3\2\2\2\u0149")
+        buf.write("\u0144\3\2\2\2\u014a\u014d\3\2\2\2\u014b\u0149\3\2\2\2")
+        buf.write("\u014b\u014c\3\2\2\2\u014c\u0150\3\2\2\2\u014d\u014b\3")
+        buf.write("\2\2\2\u014e\u014f\7\34\2\2\u014f\u0151\5\"\22\2\u0150")
+        buf.write("\u014e\3\2\2\2\u0150\u0151\3\2\2\2\u0151-\3\2\2\2\u0152")
+        buf.write("\u0166\7\35\2\2\u0153\u0154\5(\25\2\u0154\u0155\7=\2\2")
+        buf.write("\u0155\u0156\58\35\2\u0156\u0157\7=\2\2\u0157\u0158\5")
+        buf.write("(\25\2\u0158\u0167\3\2\2\2\u0159\u0167\58\35\2\u015a\u015d")
+        buf.write("\7\64\2\2\u015b\u015d\5$\23\2\u015c\u015a\3\2\2\2\u015c")
+        buf.write("\u015b\3\2\2\2\u015d\u015e\3\2\2\2\u015e\u0161\7\4\2\2")
+        buf.write("\u015f\u0162\7\64\2\2\u0160\u0162\5$\23\2\u0161\u015f")
+        buf.write("\3\2\2\2\u0161\u0160\3\2\2\2\u0162\u0163\3\2\2\2\u0163")
+        buf.write("\u0164\7\24\2\2\u0164\u0165\7\36\2\2\u0165\u0167\7\64")
+        buf.write("\2\2\u0166\u0153\3\2\2\2\u0166\u0159\3\2\2\2\u0166\u015c")
+        buf.write("\3\2\2\2\u0167\u0168\3\2\2\2\u0168\u0169\5\"\22\2\u0169")
+        buf.write("/\3\2\2\2\u016a\u016c\7.\2\2\u016b\u016d\7=\2\2\u016c")
+        buf.write("\u016b\3\2\2\2\u016c\u016d\3\2\2\2\u016d\61\3\2\2\2\u016e")
+        buf.write("\u0170\7/\2\2\u016f\u0171\7=\2\2\u0170\u016f\3\2\2\2\u0170")
+        buf.write("\u0171\3\2\2\2\u0171\63\3\2\2\2\u0172\u0174\7-\2\2\u0173")
+        buf.write("\u0175\58\35\2\u0174\u0173\3\2\2\2\u0174\u0175\3\2\2\2")
+        buf.write("\u0175\u0177\3\2\2\2\u0176\u0178\7=\2\2\u0177\u0176\3")
+        buf.write("\2\2\2\u0177\u0178\3\2\2\2\u0178\65\3\2\2\2\u0179\u017c")
+        buf.write("\7\64\2\2\u017a\u017b\7\32\2\2\u017b\u017d\7\64\2\2\u017c")
+        buf.write("\u017a\3\2\2\2\u017c\u017d\3\2\2\2\u017d\u017e\3\2\2\2")
+        buf.write("\u017e\u0180\7\13\2\2\u017f\u0181\5:\36\2\u0180\u017f")
+        buf.write("\3\2\2\2\u0180\u0181\3\2\2\2\u0181\u0182\3\2\2\2\u0182")
+        buf.write("\u0184\7\f\2\2\u0183\u0185\t\2\2\2\u0184\u0183\3\2\2\2")
+        buf.write("\u0184\u0185\3\2\2\2\u0185\67\3\2\2\2\u0186\u0187\b\35")
+        buf.write("\1\2\u0187\u0188\7,\2\2\u0188\u01b3\58\35\17\u0189\u018a")
+        buf.write("\7\13\2\2\u018a\u018b\58\35\2\u018b\u018c\7\f\2\2\u018c")
+        buf.write("\u01b3\3\2\2\2\u018d\u01b3\7\64\2\2\u018e\u018f\7\64\2")
+        buf.write("\2\u018f\u0191\7\13\2\2\u0190\u0192\5:\36\2\u0191\u0190")
+        buf.write("\3\2\2\2\u0191\u0192\3\2\2\2\u0192\u0193\3\2\2\2\u0193")
+        buf.write("\u01b3\7\f\2\2\u0194\u0196\7\64\2\2\u0195\u0194\3\2\2")
+        buf.write("\2\u0195\u0196\3\2\2\2\u0196\u0197\3\2\2\2\u0197\u01b3")
+        buf.write("\5\36\20\2\u0198\u019a\7\64\2\2\u0199\u019b\5\36\20\2")
+        buf.write("\u019a\u0199\3\2\2\2\u019a\u019b\3\2\2\2\u019b\u019c\3")
+        buf.write("\2\2\2\u019c\u019d\7\32\2\2\u019d\u01a3\7\64\2\2\u019e")
+        buf.write("\u01a0\7\13\2\2\u019f\u01a1\5:\36\2\u01a0\u019f\3\2\2")
+        buf.write("\2\u01a0\u01a1\3\2\2\2\u01a1\u01a2\3\2\2\2\u01a2\u01a4")
+        buf.write("\7\f\2\2\u01a3\u019e\3\2\2\2\u01a3\u01a4\3\2\2\2\u01a4")
+        buf.write("\u01b3\3\2\2\2\u01a5\u01a7\7#\2\2\u01a6\u01a5\3\2\2\2")
+        buf.write("\u01a6\u01a7\3\2\2\2\u01a7\u01a8\3\2\2\2\u01a8\u01b3\7")
+        buf.write("\66\2\2\u01a9\u01ab\7#\2\2\u01aa\u01a9\3\2\2\2\u01aa\u01ab")
+        buf.write("\3\2\2\2\u01ab\u01ac\3\2\2\2\u01ac\u01b3\7\67\2\2\u01ad")
+        buf.write("\u01b3\78\2\2\u01ae\u01b3\7\63\2\2\u01af\u01b3\7\62\2")
+        buf.write("\2\u01b0\u01b3\7\60\2\2\u01b1\u01b3\5\20\t\2\u01b2\u0186")
+        buf.write("\3\2\2\2\u01b2\u0189\3\2\2\2\u01b2\u018d\3\2\2\2\u01b2")
+        buf.write("\u018e\3\2\2\2\u01b2\u0195\3\2\2\2\u01b2\u0198\3\2\2\2")
+        buf.write("\u01b2\u01a6\3\2\2\2\u01b2\u01aa\3\2\2\2\u01b2\u01ad\3")
+        buf.write("\2\2\2\u01b2\u01ae\3\2\2\2\u01b2\u01af\3\2\2\2\u01b2\u01b0")
+        buf.write("\3\2\2\2\u01b2\u01b1\3\2\2\2\u01b3\u01c2\3\2\2\2\u01b4")
+        buf.write("\u01b5\f\23\2\2\u01b5\u01b6\t\5\2\2\u01b6\u01c1\58\35")
+        buf.write("\24\u01b7\u01b8\f\22\2\2\u01b8\u01b9\t\6\2\2\u01b9\u01c1")
+        buf.write("\58\35\23\u01ba\u01bb\f\21\2\2\u01bb\u01bc\t\7\2\2\u01bc")
+        buf.write("\u01c1\58\35\22\u01bd\u01be\f\20\2\2\u01be\u01bf\t\b\2")
+        buf.write("\2\u01bf\u01c1\58\35\21\u01c0\u01b4\3\2\2\2\u01c0\u01b7")
+        buf.write("\3\2\2\2\u01c0\u01ba\3\2\2\2\u01c0\u01bd\3\2\2\2\u01c1")
+        buf.write("\u01c4\3\2\2\2\u01c2\u01c0\3\2\2\2\u01c2\u01c3\3\2\2\2")
+        buf.write("\u01c39\3\2\2\2\u01c4\u01c2\3\2\2\2\u01c5\u01ca\58\35")
+        buf.write("\2\u01c6\u01c7\7\4\2\2\u01c7\u01c9\58\35\2\u01c8\u01c6")
+        buf.write("\3\2\2\2\u01c9\u01cc\3\2\2\2\u01ca\u01c8\3\2\2\2\u01ca")
+        buf.write("\u01cb\3\2\2\2\u01cb;\3\2\2\2\u01cc\u01ca\3\2\2\2=?GN")
+        buf.write("Y]eip~\u0089\u0091\u009d\u00a2\u00ae\u00b9\u00bd\u00c2")
         buf.write("\u00cd\u00d2\u00d6\u00df\u00e7\u00f2\u00f9\u00fc\u00ff")
         buf.write("\u0107\u010d\u0112\u0116\u0119\u0121\u0126\u0132\u0138")
-        buf.write("\u013f\u0146\u0152\u0156\u015b\u0167\u016e\u0172\u0176")
-        buf.write("\u0183\u0187\u018f\u0192\u019b\u01a9\u01ab\u01b3")
+        buf.write("\u013f\u014b\u0150\u015c\u0161\u0166\u016c\u0170\u0174")
+        buf.write("\u0177\u017c\u0180\u0184\u0191\u0195\u019a\u01a0\u01a3")
+        buf.write("\u01a6\u01aa\u01b2\u01c0\u01c2\u01ca")
         return buf.getvalue()
 
 
@@ -426,7 +441,7 @@ class MiniGoParser ( Parser ):
                 self.state = 61 
                 self._errHandler.sync(self)
                 _la = self._input.LA(1)
-                if not ((((_la) & ~0x3f) == 0 and ((1 << _la) & ((1 << MiniGoParser.T__0) | (1 << MiniGoParser.T__3) | (1 << MiniGoParser.T__4) | (1 << MiniGoParser.T__8) | (1 << MiniGoParser.T__10) | (1 << MiniGoParser.T__14) | (1 << MiniGoParser.T__24) | (1 << MiniGoParser.T__26) | (1 << MiniGoParser.T__41) | (1 << MiniGoParser.RETURN) | (1 << MiniGoParser.BREAK) | (1 << MiniGoParser.CONTINUE) | (1 << MiniGoParser.NIL) | (1 << MiniGoParser.BOOLLIT) | (1 << MiniGoParser.KEYWORD) | (1 << MiniGoParser.ID) | (1 << MiniGoParser.INTLIT) | (1 << MiniGoParser.FLOATLIT) | (1 << MiniGoParser.STRINGLIT))) != 0)):
+                if not ((((_la) & ~0x3f) == 0 and ((1 << _la) & ((1 << MiniGoParser.T__0) | (1 << MiniGoParser.T__3) | (1 << MiniGoParser.T__4) | (1 << MiniGoParser.T__8) | (1 << MiniGoParser.T__10) | (1 << MiniGoParser.T__14) | (1 << MiniGoParser.T__24) | (1 << MiniGoParser.T__26) | (1 << MiniGoParser.T__32) | (1 << MiniGoParser.T__41) | (1 << MiniGoParser.RETURN) | (1 << MiniGoParser.BREAK) | (1 << MiniGoParser.CONTINUE) | (1 << MiniGoParser.NIL) | (1 << MiniGoParser.BOOLLIT) | (1 << MiniGoParser.KEYWORD) | (1 << MiniGoParser.ID) | (1 << MiniGoParser.INTLIT) | (1 << MiniGoParser.FLOATLIT) | (1 << MiniGoParser.STRINGLIT))) != 0)):
                     break
 
             self.state = 63
@@ -1730,7 +1745,7 @@ class MiniGoParser ( Parser ):
                 self.state = 264
                 self.multidimarray()
                 pass
-            elif token in [MiniGoParser.T__8, MiniGoParser.T__14, MiniGoParser.T__41, MiniGoParser.NIL, MiniGoParser.BOOLLIT, MiniGoParser.KEYWORD, MiniGoParser.ID, MiniGoParser.INTLIT, MiniGoParser.FLOATLIT, MiniGoParser.STRINGLIT]:
+            elif token in [MiniGoParser.T__8, MiniGoParser.T__14, MiniGoParser.T__32, MiniGoParser.T__41, MiniGoParser.NIL, MiniGoParser.BOOLLIT, MiniGoParser.KEYWORD, MiniGoParser.ID, MiniGoParser.INTLIT, MiniGoParser.FLOATLIT, MiniGoParser.STRINGLIT]:
                 self.state = 267
                 self._errHandler.sync(self)
                 la_ = self._interp.adaptivePredict(self._input,27,self._ctx)
@@ -1831,7 +1846,7 @@ class MiniGoParser ( Parser ):
             self.state = 287
             self._errHandler.sync(self)
             _la = self._input.LA(1)
-            while (((_la) & ~0x3f) == 0 and ((1 << _la) & ((1 << MiniGoParser.T__0) | (1 << MiniGoParser.T__3) | (1 << MiniGoParser.T__4) | (1 << MiniGoParser.T__8) | (1 << MiniGoParser.T__10) | (1 << MiniGoParser.T__14) | (1 << MiniGoParser.T__24) | (1 << MiniGoParser.T__26) | (1 << MiniGoParser.T__41) | (1 << MiniGoParser.RETURN) | (1 << MiniGoParser.BREAK) | (1 << MiniGoParser.CONTINUE) | (1 << MiniGoParser.NIL) | (1 << MiniGoParser.BOOLLIT) | (1 << MiniGoParser.KEYWORD) | (1 << MiniGoParser.ID) | (1 << MiniGoParser.INTLIT) | (1 << MiniGoParser.FLOATLIT) | (1 << MiniGoParser.STRINGLIT))) != 0):
+            while (((_la) & ~0x3f) == 0 and ((1 << _la) & ((1 << MiniGoParser.T__0) | (1 << MiniGoParser.T__3) | (1 << MiniGoParser.T__4) | (1 << MiniGoParser.T__8) | (1 << MiniGoParser.T__10) | (1 << MiniGoParser.T__14) | (1 << MiniGoParser.T__24) | (1 << MiniGoParser.T__26) | (1 << MiniGoParser.T__32) | (1 << MiniGoParser.T__41) | (1 << MiniGoParser.RETURN) | (1 << MiniGoParser.BREAK) | (1 << MiniGoParser.CONTINUE) | (1 << MiniGoParser.NIL) | (1 << MiniGoParser.BOOLLIT) | (1 << MiniGoParser.KEYWORD) | (1 << MiniGoParser.ID) | (1 << MiniGoParser.INTLIT) | (1 << MiniGoParser.FLOATLIT) | (1 << MiniGoParser.STRINGLIT))) != 0):
                 self.state = 284
                 self.stmt()
                 self.state = 289
@@ -2152,8 +2167,11 @@ class MiniGoParser ( Parser ):
             super().__init__(parent, invokingState)
             self.parser = parser
 
-        def expr(self):
-            return self.getTypedRuleContext(MiniGoParser.ExprContext,0)
+        def expr(self, i:int=None):
+            if i is None:
+                return self.getTypedRuleContexts(MiniGoParser.ExprContext)
+            else:
+                return self.getTypedRuleContext(MiniGoParser.ExprContext,i)
 
 
         def block(self, i:int=None):
@@ -2188,13 +2206,30 @@ class MiniGoParser ( Parser ):
             self.expr(0)
             self.state = 321
             self.block()
-            self.state = 324
+            self.state = 329
+            self._errHandler.sync(self)
+            _alt = self._interp.adaptivePredict(self._input,36,self._ctx)
+            while _alt!=2 and _alt!=ATN.INVALID_ALT_NUMBER:
+                if _alt==1:
+                    self.state = 322
+                    self.match(MiniGoParser.T__25)
+                    self.state = 323
+                    self.match(MiniGoParser.T__24)
+                    self.state = 324
+                    self.expr(0)
+                    self.state = 325
+                    self.block() 
+                self.state = 331
+                self._errHandler.sync(self)
+                _alt = self._interp.adaptivePredict(self._input,36,self._ctx)
+
+            self.state = 334
             self._errHandler.sync(self)
             _la = self._input.LA(1)
             if _la==MiniGoParser.T__25:
-                self.state = 322
+                self.state = 332
                 self.match(MiniGoParser.T__25)
-                self.state = 323
+                self.state = 333
                 self.block()
 
 
@@ -2266,68 +2301,70 @@ class MiniGoParser ( Parser ):
         self.enterRule(localctx, 44, self.RULE_forstmt)
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 326
+            self.state = 336
             self.match(MiniGoParser.T__26)
-            self.state = 345
+            self.state = 356
             self._errHandler.sync(self)
-            la_ = self._interp.adaptivePredict(self._input,39,self._ctx)
+            la_ = self._interp.adaptivePredict(self._input,40,self._ctx)
             if la_ == 1:
-                self.state = 327
+                self.state = 337
                 self.assignstmt()
-                self.state = 328
+                self.state = 338
                 self.match(MiniGoParser.SEMI)
-                self.state = 329
+                self.state = 339
                 self.expr(0)
-                self.state = 330
+                self.state = 340
                 self.match(MiniGoParser.SEMI)
-                self.state = 331
+                self.state = 341
                 self.assignstmt()
                 pass
 
             elif la_ == 2:
-                self.state = 333
+                self.state = 343
                 self.expr(0)
                 pass
 
             elif la_ == 3:
-                self.state = 336
+                self.state = 346
                 self._errHandler.sync(self)
                 token = self._input.LA(1)
                 if token in [MiniGoParser.ID]:
-                    self.state = 334
+                    self.state = 344
                     self.match(MiniGoParser.ID)
                     pass
                 elif token in [MiniGoParser.T__16]:
-                    self.state = 335
+                    self.state = 345
                     self.blank_id()
                     pass
                 else:
                     raise NoViableAltException(self)
 
-                self.state = 340
+                self.state = 348
+                self.match(MiniGoParser.T__1)
+                self.state = 351
                 self._errHandler.sync(self)
                 token = self._input.LA(1)
                 if token in [MiniGoParser.ID]:
-                    self.state = 338
+                    self.state = 349
                     self.match(MiniGoParser.ID)
                     pass
                 elif token in [MiniGoParser.T__16]:
-                    self.state = 339
+                    self.state = 350
                     self.blank_id()
                     pass
                 else:
                     raise NoViableAltException(self)
 
-                self.state = 342
+                self.state = 353
                 self.match(MiniGoParser.T__17)
-                self.state = 343
+                self.state = 354
                 self.match(MiniGoParser.T__27)
-                self.state = 344
+                self.state = 355
                 self.match(MiniGoParser.ID)
                 pass
 
 
-            self.state = 347
+            self.state = 358
             self.block()
         except RecognitionException as re:
             localctx.exception = re
@@ -2367,12 +2404,19 @@ class MiniGoParser ( Parser ):
 
         localctx = MiniGoParser.BreakstmtContext(self, self._ctx, self.state)
         self.enterRule(localctx, 46, self.RULE_breakstmt)
+        self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 349
+            self.state = 360
             self.match(MiniGoParser.BREAK)
-            self.state = 350
-            self.match(MiniGoParser.SEMI)
+            self.state = 362
+            self._errHandler.sync(self)
+            _la = self._input.LA(1)
+            if _la==MiniGoParser.SEMI:
+                self.state = 361
+                self.match(MiniGoParser.SEMI)
+
+
         except RecognitionException as re:
             localctx.exception = re
             self._errHandler.reportError(self, re)
@@ -2411,12 +2455,19 @@ class MiniGoParser ( Parser ):
 
         localctx = MiniGoParser.ContinuestmtContext(self, self._ctx, self.state)
         self.enterRule(localctx, 48, self.RULE_continuestmt)
+        self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 352
+            self.state = 364
             self.match(MiniGoParser.CONTINUE)
-            self.state = 353
-            self.match(MiniGoParser.SEMI)
+            self.state = 366
+            self._errHandler.sync(self)
+            _la = self._input.LA(1)
+            if _la==MiniGoParser.SEMI:
+                self.state = 365
+                self.match(MiniGoParser.SEMI)
+
+
         except RecognitionException as re:
             localctx.exception = re
             self._errHandler.reportError(self, re)
@@ -2436,12 +2487,12 @@ class MiniGoParser ( Parser ):
         def RETURN(self):
             return self.getToken(MiniGoParser.RETURN, 0)
 
-        def SEMI(self):
-            return self.getToken(MiniGoParser.SEMI, 0)
-
         def expr(self):
             return self.getTypedRuleContext(MiniGoParser.ExprContext,0)
 
+
+        def SEMI(self):
+            return self.getToken(MiniGoParser.SEMI, 0)
 
         def getRuleIndex(self):
             return MiniGoParser.RULE_returnstmt
@@ -2462,18 +2513,24 @@ class MiniGoParser ( Parser ):
         self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 355
+            self.state = 368
             self.match(MiniGoParser.RETURN)
-            self.state = 357
+            self.state = 370
             self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            if (((_la) & ~0x3f) == 0 and ((1 << _la) & ((1 << MiniGoParser.T__8) | (1 << MiniGoParser.T__14) | (1 << MiniGoParser.T__41) | (1 << MiniGoParser.NIL) | (1 << MiniGoParser.BOOLLIT) | (1 << MiniGoParser.KEYWORD) | (1 << MiniGoParser.ID) | (1 << MiniGoParser.INTLIT) | (1 << MiniGoParser.FLOATLIT) | (1 << MiniGoParser.STRINGLIT))) != 0):
-                self.state = 356
+            la_ = self._interp.adaptivePredict(self._input,43,self._ctx)
+            if la_ == 1:
+                self.state = 369
                 self.expr(0)
 
 
-            self.state = 359
-            self.match(MiniGoParser.SEMI)
+            self.state = 373
+            self._errHandler.sync(self)
+            _la = self._input.LA(1)
+            if _la==MiniGoParser.SEMI:
+                self.state = 372
+                self.match(MiniGoParser.SEMI)
+
+
         except RecognitionException as re:
             localctx.exception = re
             self._errHandler.reportError(self, re)
@@ -2525,35 +2582,35 @@ class MiniGoParser ( Parser ):
         self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 361
+            self.state = 375
             self.match(MiniGoParser.ID)
-            self.state = 364
+            self.state = 378
             self._errHandler.sync(self)
             _la = self._input.LA(1)
             if _la==MiniGoParser.T__23:
-                self.state = 362
+                self.state = 376
                 self.match(MiniGoParser.T__23)
-                self.state = 363
+                self.state = 377
                 self.match(MiniGoParser.ID)
 
 
-            self.state = 366
+            self.state = 380
             self.match(MiniGoParser.T__8)
-            self.state = 368
+            self.state = 382
             self._errHandler.sync(self)
             _la = self._input.LA(1)
-            if (((_la) & ~0x3f) == 0 and ((1 << _la) & ((1 << MiniGoParser.T__8) | (1 << MiniGoParser.T__14) | (1 << MiniGoParser.T__41) | (1 << MiniGoParser.NIL) | (1 << MiniGoParser.BOOLLIT) | (1 << MiniGoParser.KEYWORD) | (1 << MiniGoParser.ID) | (1 << MiniGoParser.INTLIT) | (1 << MiniGoParser.FLOATLIT) | (1 << MiniGoParser.STRINGLIT))) != 0):
-                self.state = 367
+            if (((_la) & ~0x3f) == 0 and ((1 << _la) & ((1 << MiniGoParser.T__8) | (1 << MiniGoParser.T__14) | (1 << MiniGoParser.T__32) | (1 << MiniGoParser.T__41) | (1 << MiniGoParser.NIL) | (1 << MiniGoParser.BOOLLIT) | (1 << MiniGoParser.KEYWORD) | (1 << MiniGoParser.ID) | (1 << MiniGoParser.INTLIT) | (1 << MiniGoParser.FLOATLIT) | (1 << MiniGoParser.STRINGLIT))) != 0):
+                self.state = 381
                 self.arglist()
 
 
-            self.state = 370
+            self.state = 384
             self.match(MiniGoParser.T__9)
-            self.state = 372
+            self.state = 386
             self._errHandler.sync(self)
             _la = self._input.LA(1)
             if _la==MiniGoParser.SEMI or _la==MiniGoParser.NEWLINE:
-                self.state = 371
+                self.state = 385
                 _la = self._input.LA(1)
                 if not(_la==MiniGoParser.SEMI or _la==MiniGoParser.NEWLINE):
                     self._errHandler.recoverInline(self)
@@ -2642,211 +2699,235 @@ class MiniGoParser ( Parser ):
         self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 409
+            self.state = 432
             self._errHandler.sync(self)
-            la_ = self._interp.adaptivePredict(self._input,48,self._ctx)
+            la_ = self._interp.adaptivePredict(self._input,55,self._ctx)
             if la_ == 1:
-                self.state = 375
+                self.state = 389
                 self.match(MiniGoParser.T__41)
-                self.state = 376
+                self.state = 390
                 self.expr(13)
                 pass
 
             elif la_ == 2:
-                self.state = 377
+                self.state = 391
                 self.match(MiniGoParser.T__8)
-                self.state = 378
+                self.state = 392
                 self.expr(0)
-                self.state = 379
+                self.state = 393
                 self.match(MiniGoParser.T__9)
                 pass
 
             elif la_ == 3:
-                self.state = 381
+                self.state = 395
                 self.match(MiniGoParser.ID)
                 pass
 
             elif la_ == 4:
-                self.state = 382
+                self.state = 396
                 self.match(MiniGoParser.ID)
-                self.state = 383
+                self.state = 397
                 self.match(MiniGoParser.T__8)
-                self.state = 385
+                self.state = 399
                 self._errHandler.sync(self)
                 _la = self._input.LA(1)
-                if (((_la) & ~0x3f) == 0 and ((1 << _la) & ((1 << MiniGoParser.T__8) | (1 << MiniGoParser.T__14) | (1 << MiniGoParser.T__41) | (1 << MiniGoParser.NIL) | (1 << MiniGoParser.BOOLLIT) | (1 << MiniGoParser.KEYWORD) | (1 << MiniGoParser.ID) | (1 << MiniGoParser.INTLIT) | (1 << MiniGoParser.FLOATLIT) | (1 << MiniGoParser.STRINGLIT))) != 0):
-                    self.state = 384
+                if (((_la) & ~0x3f) == 0 and ((1 << _la) & ((1 << MiniGoParser.T__8) | (1 << MiniGoParser.T__14) | (1 << MiniGoParser.T__32) | (1 << MiniGoParser.T__41) | (1 << MiniGoParser.NIL) | (1 << MiniGoParser.BOOLLIT) | (1 << MiniGoParser.KEYWORD) | (1 << MiniGoParser.ID) | (1 << MiniGoParser.INTLIT) | (1 << MiniGoParser.FLOATLIT) | (1 << MiniGoParser.STRINGLIT))) != 0):
+                    self.state = 398
                     self.arglist()
 
 
-                self.state = 387
+                self.state = 401
                 self.match(MiniGoParser.T__9)
                 pass
 
             elif la_ == 5:
-                self.state = 389
+                self.state = 403
                 self._errHandler.sync(self)
                 _la = self._input.LA(1)
                 if _la==MiniGoParser.ID:
-                    self.state = 388
+                    self.state = 402
                     self.match(MiniGoParser.ID)
 
 
-                self.state = 391
+                self.state = 405
                 self.arraytype()
                 pass
 
             elif la_ == 6:
-                self.state = 392
+                self.state = 406
                 self.match(MiniGoParser.ID)
-                self.state = 393
-                self.match(MiniGoParser.T__23)
-                self.state = 394
-                self.match(MiniGoParser.ID)
-                self.state = 400
+                self.state = 408
                 self._errHandler.sync(self)
-                la_ = self._interp.adaptivePredict(self._input,47,self._ctx)
+                _la = self._input.LA(1)
+                if _la==MiniGoParser.T__14:
+                    self.state = 407
+                    self.arraytype()
+
+
+                self.state = 410
+                self.match(MiniGoParser.T__23)
+                self.state = 411
+                self.match(MiniGoParser.ID)
+                self.state = 417
+                self._errHandler.sync(self)
+                la_ = self._interp.adaptivePredict(self._input,52,self._ctx)
                 if la_ == 1:
-                    self.state = 395
+                    self.state = 412
                     self.match(MiniGoParser.T__8)
-                    self.state = 397
+                    self.state = 414
                     self._errHandler.sync(self)
                     _la = self._input.LA(1)
-                    if (((_la) & ~0x3f) == 0 and ((1 << _la) & ((1 << MiniGoParser.T__8) | (1 << MiniGoParser.T__14) | (1 << MiniGoParser.T__41) | (1 << MiniGoParser.NIL) | (1 << MiniGoParser.BOOLLIT) | (1 << MiniGoParser.KEYWORD) | (1 << MiniGoParser.ID) | (1 << MiniGoParser.INTLIT) | (1 << MiniGoParser.FLOATLIT) | (1 << MiniGoParser.STRINGLIT))) != 0):
-                        self.state = 396
+                    if (((_la) & ~0x3f) == 0 and ((1 << _la) & ((1 << MiniGoParser.T__8) | (1 << MiniGoParser.T__14) | (1 << MiniGoParser.T__32) | (1 << MiniGoParser.T__41) | (1 << MiniGoParser.NIL) | (1 << MiniGoParser.BOOLLIT) | (1 << MiniGoParser.KEYWORD) | (1 << MiniGoParser.ID) | (1 << MiniGoParser.INTLIT) | (1 << MiniGoParser.FLOATLIT) | (1 << MiniGoParser.STRINGLIT))) != 0):
+                        self.state = 413
                         self.arglist()
 
 
-                    self.state = 399
+                    self.state = 416
                     self.match(MiniGoParser.T__9)
 
 
                 pass
 
             elif la_ == 7:
-                self.state = 402
+                self.state = 420
+                self._errHandler.sync(self)
+                _la = self._input.LA(1)
+                if _la==MiniGoParser.T__32:
+                    self.state = 419
+                    self.match(MiniGoParser.T__32)
+
+
+                self.state = 422
                 self.match(MiniGoParser.INTLIT)
                 pass
 
             elif la_ == 8:
-                self.state = 403
+                self.state = 424
+                self._errHandler.sync(self)
+                _la = self._input.LA(1)
+                if _la==MiniGoParser.T__32:
+                    self.state = 423
+                    self.match(MiniGoParser.T__32)
+
+
+                self.state = 426
                 self.match(MiniGoParser.FLOATLIT)
                 pass
 
             elif la_ == 9:
-                self.state = 404
+                self.state = 427
                 self.match(MiniGoParser.STRINGLIT)
                 pass
 
             elif la_ == 10:
-                self.state = 405
+                self.state = 428
                 self.match(MiniGoParser.KEYWORD)
                 pass
 
             elif la_ == 11:
-                self.state = 406
+                self.state = 429
                 self.match(MiniGoParser.BOOLLIT)
                 pass
 
             elif la_ == 12:
-                self.state = 407
+                self.state = 430
                 self.match(MiniGoParser.NIL)
                 pass
 
             elif la_ == 13:
-                self.state = 408
+                self.state = 431
                 self.objdecl()
                 pass
 
 
             self._ctx.stop = self._input.LT(-1)
-            self.state = 425
+            self.state = 448
             self._errHandler.sync(self)
-            _alt = self._interp.adaptivePredict(self._input,50,self._ctx)
+            _alt = self._interp.adaptivePredict(self._input,57,self._ctx)
             while _alt!=2 and _alt!=ATN.INVALID_ALT_NUMBER:
                 if _alt==1:
                     if self._parseListeners is not None:
                         self.triggerExitRuleEvent()
                     _prevctx = localctx
-                    self.state = 423
+                    self.state = 446
                     self._errHandler.sync(self)
-                    la_ = self._interp.adaptivePredict(self._input,49,self._ctx)
+                    la_ = self._interp.adaptivePredict(self._input,56,self._ctx)
                     if la_ == 1:
                         localctx = MiniGoParser.ExprContext(self, _parentctx, _parentState)
                         self.pushNewRecursionContext(localctx, _startState, self.RULE_expr)
-                        self.state = 411
+                        self.state = 434
                         if not self.precpred(self._ctx, 17):
                             from antlr4.error.Errors import FailedPredicateException
                             raise FailedPredicateException(self, "self.precpred(self._ctx, 17)")
-                        self.state = 412
+                        self.state = 435
                         _la = self._input.LA(1)
                         if not((((_la) & ~0x3f) == 0 and ((1 << _la) & ((1 << MiniGoParser.T__28) | (1 << MiniGoParser.T__29) | (1 << MiniGoParser.T__30))) != 0)):
                             self._errHandler.recoverInline(self)
                         else:
                             self._errHandler.reportMatch(self)
                             self.consume()
-                        self.state = 413
+                        self.state = 436
                         self.expr(18)
                         pass
 
                     elif la_ == 2:
                         localctx = MiniGoParser.ExprContext(self, _parentctx, _parentState)
                         self.pushNewRecursionContext(localctx, _startState, self.RULE_expr)
-                        self.state = 414
+                        self.state = 437
                         if not self.precpred(self._ctx, 16):
                             from antlr4.error.Errors import FailedPredicateException
                             raise FailedPredicateException(self, "self.precpred(self._ctx, 16)")
-                        self.state = 415
+                        self.state = 438
                         _la = self._input.LA(1)
                         if not(_la==MiniGoParser.T__31 or _la==MiniGoParser.T__32):
                             self._errHandler.recoverInline(self)
                         else:
                             self._errHandler.reportMatch(self)
                             self.consume()
-                        self.state = 416
+                        self.state = 439
                         self.expr(17)
                         pass
 
                     elif la_ == 3:
                         localctx = MiniGoParser.ExprContext(self, _parentctx, _parentState)
                         self.pushNewRecursionContext(localctx, _startState, self.RULE_expr)
-                        self.state = 417
+                        self.state = 440
                         if not self.precpred(self._ctx, 15):
                             from antlr4.error.Errors import FailedPredicateException
                             raise FailedPredicateException(self, "self.precpred(self._ctx, 15)")
-                        self.state = 418
+                        self.state = 441
                         _la = self._input.LA(1)
                         if not((((_la) & ~0x3f) == 0 and ((1 << _la) & ((1 << MiniGoParser.T__33) | (1 << MiniGoParser.T__34) | (1 << MiniGoParser.T__35) | (1 << MiniGoParser.T__36) | (1 << MiniGoParser.T__37) | (1 << MiniGoParser.T__38))) != 0)):
                             self._errHandler.recoverInline(self)
                         else:
                             self._errHandler.reportMatch(self)
                             self.consume()
-                        self.state = 419
+                        self.state = 442
                         self.expr(16)
                         pass
 
                     elif la_ == 4:
                         localctx = MiniGoParser.ExprContext(self, _parentctx, _parentState)
                         self.pushNewRecursionContext(localctx, _startState, self.RULE_expr)
-                        self.state = 420
+                        self.state = 443
                         if not self.precpred(self._ctx, 14):
                             from antlr4.error.Errors import FailedPredicateException
                             raise FailedPredicateException(self, "self.precpred(self._ctx, 14)")
-                        self.state = 421
+                        self.state = 444
                         _la = self._input.LA(1)
                         if not(_la==MiniGoParser.T__39 or _la==MiniGoParser.T__40):
                             self._errHandler.recoverInline(self)
                         else:
                             self._errHandler.reportMatch(self)
                             self.consume()
-                        self.state = 422
+                        self.state = 445
                         self.expr(15)
                         pass
 
              
-                self.state = 427
+                self.state = 450
                 self._errHandler.sync(self)
-                _alt = self._interp.adaptivePredict(self._input,50,self._ctx)
+                _alt = self._interp.adaptivePredict(self._input,57,self._ctx)
 
         except RecognitionException as re:
             localctx.exception = re
@@ -2890,17 +2971,17 @@ class MiniGoParser ( Parser ):
         self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 428
+            self.state = 451
             self.expr(0)
-            self.state = 433
+            self.state = 456
             self._errHandler.sync(self)
             _la = self._input.LA(1)
             while _la==MiniGoParser.T__1:
-                self.state = 429
+                self.state = 452
                 self.match(MiniGoParser.T__1)
-                self.state = 430
+                self.state = 453
                 self.expr(0)
-                self.state = 435
+                self.state = 458
                 self._errHandler.sync(self)
                 _la = self._input.LA(1)
 

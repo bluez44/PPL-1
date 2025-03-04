@@ -1,5 +1,10 @@
 
-        type School struct {
-            students [10]string;
+        func main() {
+            x := 12;
+            if (x < 12) {
+                putIntLn(x);
+            } else if (x == 12) {
+                putStringLn("x is equal to 12");
+            }
         };
         

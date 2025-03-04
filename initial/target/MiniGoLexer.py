@@ -444,7 +444,7 @@ class MiniGoLexer(Lexer):
 
     def UNCLOSE_STRING_action(self, localctx:RuleContext , actionIndex:int):
         if actionIndex == 0:
-            raise UncloseString(self.text)
+            raise UncloseString(self.text[:-1])
      
 
 

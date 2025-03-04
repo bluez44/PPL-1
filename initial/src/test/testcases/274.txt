@@ -1,6 +1,4 @@
 
-        type Shape interface {
-            getArea() float;
-            getPerimeter() float;
-        };
+        const x = 1;
+        const y = "Hello";
         

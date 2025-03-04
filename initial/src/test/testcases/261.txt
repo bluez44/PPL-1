@@ -1,5 +1,5 @@
 
-        func invalid() string int {
-            return "Hello";
+        func foo() {
+            putStringLn("Hello");
         };
         

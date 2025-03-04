@@ -1,7 +1,11 @@
 
-        var x = 3;
-        x := 2;
-        func main() {
-            x := arr[2] + arr[3] * 5;
+        type Person struct {
+            name string;
+            age int;
+        };
+        
+        func foo(z string, p Person) int {
+            putStringLn(z + p.name);
+            return p.age;
         };
         

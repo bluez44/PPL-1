@@ -1,6 +1,4 @@
 
-        func main() {
-            r := Rectangle{width: 10, height: 5};
-            area := r.getArea();
-        };
+        const x = 1;
+        const y = 2.0;
         

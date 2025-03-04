@@ -5,4 +5,5 @@
         var t float = 1.0E-2;
         var u float = 1.0e+2;
         var a float = 1.0E+2;
+        var b float = 1.E2;
         

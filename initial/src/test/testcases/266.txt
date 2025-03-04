@@ -1,5 +1,6 @@
 
-        func main() {
-            result := add(2, multiply(3, 4));
+        func foo(x, y float, z string) int {
+            putStringLn(z);
+            return x + y;
         };
         

@@ -1,5 +1,4 @@
 
-        func greet(name string = "Guest") {
-            fmt.Println("Hello, " + name);
-        };
+        const x = 1;
+        const y = 2;
         
